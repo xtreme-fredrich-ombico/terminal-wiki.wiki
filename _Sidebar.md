@@ -8,6 +8,6 @@
 [open](Open)  
 [history](History)  
 [cat](Cat)  
-[clear](Clear) 
+[clear](Clear)  
 [pipe](Pipe)   
 [grep](Grep)  
