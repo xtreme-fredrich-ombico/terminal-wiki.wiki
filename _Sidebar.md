@@ -1,4 +1,5 @@
 [directories](Directories)  
+[echo](Echo)  
 [pwd](Pwd)  
 [cd](Cd)  
 [ls](Ls)  
