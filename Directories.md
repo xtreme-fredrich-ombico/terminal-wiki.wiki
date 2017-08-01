@@ -18,3 +18,23 @@ will just keep you on the same directory. However it has more use when try to ru
 ```
 ./hello.sh
 ```
+
+In addition, each user has a home directory on the mac. (For windows, this would be `C:/Users/fred`) For macs, it looks like: `/Users/fred`. Inside, you'll have folders like:
+```
+Applications
+Desktop
+Documents
+Downloads
+Library
+... etc ...
+```
+
+You can refer to things from your home directory using the `~` sign. E.g.
+```
+cd ~/Library
+```
+
+This is a shortcut for
+```
+cd /Users/fred/Library
+```
