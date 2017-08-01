@@ -1,7 +1,7 @@
 [directories](Directories)  
-pwd  
-cd  
-ls  
+[pwd](Pwd)  
+[cd](Cd)  
+[ls](Ls)  
 mv  
 cp  
 which  
