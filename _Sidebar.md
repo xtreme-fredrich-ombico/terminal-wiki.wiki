@@ -8,4 +8,6 @@ which
 open  
 history  
 cat  
-clear  
+clear 
+pipe   
+grep  
