@@ -1,0 +1,11 @@
+directories  
+pwd  
+cd  
+ls  
+mv  
+cp  
+which  
+open  
+history  
+cat  
+clear  
